@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Jungle Retreat Farms | Private 3BHK Pool Villa in Ghaziabad</title>
   <meta name="description" content="Book The Jungle Retreat Farms — a private 3BHK pool villa near Hindon Airport, Ghaziabad. Ideal for family staycations, bonfire nights & weekend getaways." />
-  
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- SEO Schema Markup -->
   <script type="application/ld+json">
@@ -36,15 +36,15 @@
 
   <style>
     :root {
-      --primary: #1B4332;
-      --primary-light: #2D6A4F;
+      --primary: #14221B;
+      --primary-light: #243B30;
       --accent: #D97706;
       --whatsapp: #25D366;
-      --bg: #F8F9F5;
+      --bg: #F4F5F2;
       --surface: #FFFFFF;
-      --text: #1F2937;
-      --muted: #6B7280;
-      --border: #E5E7EB;
+      --text: #1B211E;
+      --muted: #5F6863;
+      --border: #E2E6E3;
     }
 
     * {
@@ -59,70 +59,216 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding-bottom: 70px; /* Mobile bottom bar space */
+      padding-bottom: 70px;
     }
 
     @media (min-width: 769px) {
       body { padding-bottom: 0; }
     }
 
-    h1, h2, h3 {
-      font-family: 'Playfair Display', serif;
+    h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
       color: var(--primary);
-      line-height: 1.25;
+      line-height: 1.15;
     }
 
     a { text-decoration: none; color: inherit; }
 
     .container {
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 28px;
     }
 
-    /* Navbar */
+    /* Overlay Header (EdenNest Style) */
     header {
-      position: sticky;
+      position: absolute;
       top: 0;
+      left: 0;
+      right: 0;
       z-index: 1000;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
+      background: linear-gradient(to bottom, rgba(0,0,0,0.52), rgba(0,0,0,0));
     }
 
     .nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 72px;
+      height: 88px;
     }
 
     .logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.85rem;
+      font-weight: 500;
+      color: #fff;
+      letter-spacing: 0.4px;
     }
 
     .nav-links {
       display: flex;
-      gap: 28px;
+      gap: 32px;
       align-items: center;
-      font-weight: 500;
-      font-size: 0.95rem;
+      font-weight: 400;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.9);
     }
 
-    .nav-links a:hover { color: var(--primary-light); }
+    .nav-links a:hover { color: #fff; }
+
+    .nav-book-btn {
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background: rgba(15, 20, 17, 0.35);
+      backdrop-filter: blur(8px);
+      color: #fff !important;
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      transition: 0.25s;
+    }
+
+    .nav-book-btn:hover {
+      background: #fff;
+      color: #111 !important;
+      border-color: #fff;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    /* Full-Bleed Editorial Hero */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        linear-gradient(90deg, rgba(10, 14, 12, 0.72) 0%, rgba(10, 14, 12, 0.35) 55%, rgba(10, 14, 12, 0.55) 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.15) 55%, rgba(0, 0, 0, 0.72) 100%),
+        url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/m6k4daccndhjrjtwrsxa') center/cover no-repeat;
+      color: #fff;
+      padding: 150px 0 36px;
+    }
+
+    .hero-main {
+      max-width: 680px;
+      margin-top: 24px;
+    }
+
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 400;
+      text-transform: uppercase;
+      font-size: clamp(2.2rem, 5.1vw, 4.15rem);
+      line-height: 1.07;
+      letter-spacing: 0.03em;
+      color: #F4F5F3;
+      margin-bottom: 22px;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+    }
+
+    .hero p {
+      font-size: 0.96rem;
+      font-weight: 300;
+      color: rgba(244, 245, 243, 0.88);
+      max-width: 440px;
+      line-height: 1.65;
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 64px;
+    }
+
+    .hero-pills {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-pill {
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(15, 20, 17, 0.35);
+      backdrop-filter: blur(6px);
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-cta-link {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.92);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+
+    .hero-cta-link:hover {
+      color: #fff;
+      border-color: #fff;
+    }
+
+    /* Booking Bar */
+    .booking-section {
+      margin-top: -34px;
+      position: relative;
+      z-index: 20;
+    }
+
+    .booking-bar {
+      background: #fff;
+      color: var(--text);
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      align-items: end;
+      border: 1px solid var(--border);
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .field input:focus, .field select:focus { border-color: var(--primary); }
 
     .btn-primary {
       background: var(--primary);
       color: #fff !important;
-      padding: 10px 20px;
-      border-radius: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
       font-weight: 600;
+      font-size: 0.9rem;
       transition: 0.2s;
       display: inline-flex;
       align-items: center;
@@ -138,8 +284,9 @@
       background: var(--whatsapp);
       color: #fff !important;
       padding: 12px 22px;
-      border-radius: 8px;
+      border-radius: 999px;
       font-weight: 600;
+      font-size: 0.9rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -149,101 +296,14 @@
       transition: 0.2s;
     }
 
-    .btn-whatsapp:hover { filter: brightness(0.92); }
-
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: none;
-      font-size: 1.6rem;
-      cursor: pointer;
-      color: var(--primary);
-    }
-
-    /* Hero */
-    .hero {
-      position: relative;
-      min-height: 82vh;
-      display: flex;
-      align-items: center;
-      background: linear-gradient(rgba(15, 36, 26, 0.58), rgba(15, 36, 26, 0.72)),
-                  url('https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/m6k4daccndhjrjtwrsxa') center/cover no-repeat;
-      color: #fff;
-      padding: 60px 0 80px;
-    }
-
-    .hero-content {
-      max-width: 780px;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(4px);
-      padding: 6px 14px;
-      border-radius: 50px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 18px;
-      border: 1px solid rgba(255,255,255,0.3);
-    }
-
-    .hero h1 {
-      color: #fff;
-      font-size: clamp(2.1rem, 4.8vw, 3.6rem);
-      margin-bottom: 16px;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      color: #F3F4F6;
-      margin-bottom: 32px;
-      max-width: 620px;
-    }
-
-    /* Booking Bar */
-    .booking-bar {
-      background: #fff;
-      color: var(--text);
-      padding: 20px;
-      border-radius: 14px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.18);
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      align-items: end;
-      max-width: 960px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 6px;
-      letter-spacing: 0.4px;
-    }
-
-    .field input, .field select {
-      width: 100%;
-      padding: 11px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.95rem;
-      outline: none;
-    }
-
-    .field input:focus, .field select:focus {
-      border-color: var(--primary);
-    }
+    .btn-whatsapp:hover { filter: brightness(0.94); }
 
     /* Highlights Strip */
     .highlights {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 26px 0;
+      padding: 28px 0;
+      margin-top: 28px;
     }
 
     .highlights-grid {
@@ -256,54 +316,50 @@
     .highlight-item strong {
       display: block;
       color: var(--primary);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
     }
 
     .highlight-item span {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--muted);
     }
 
     /* Sections */
-    section {
-      padding: 76px 0;
-    }
+    section { padding: 78px 0; }
 
     .section-head {
       text-align: center;
-      max-width: 650px;
+      max-width: 660px;
       margin: 0 auto 48px;
     }
 
     .section-head h2 {
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-size: clamp(2.1rem, 3.6vw, 3rem);
       margin-bottom: 10px;
     }
 
-    .section-head p {
-      color: var(--muted);
-    }
+    .section-head p { color: var(--muted); }
 
     /* Room Card */
     .room-card {
       background: var(--surface);
-      border-radius: 16px;
+      border-radius: 18px;
       overflow: hidden;
       display: grid;
       grid-template-columns: 1.1fr 1fr;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.05);
       border: 1px solid var(--border);
     }
 
     .room-card img {
       width: 100%;
       height: 100%;
-      min-height: 340px;
+      min-height: 360px;
       object-fit: cover;
     }
 
     .room-body {
-      padding: 36px;
+      padding: 38px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -317,18 +373,18 @@
     }
 
     .chip {
-      background: #EDF4F0;
+      background: #EDF2EE;
       color: var(--primary);
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
       font-weight: 600;
     }
 
     .rules-box {
       background: var(--bg);
       padding: 16px;
-      border-radius: 10px;
+      border-radius: 12px;
       font-size: 0.9rem;
       margin-bottom: 24px;
       border-left: 4px solid var(--accent);
@@ -347,29 +403,15 @@
     .amenity-card {
       background: var(--surface);
       padding: 24px 20px;
-      border-radius: 12px;
+      border-radius: 14px;
       border: 1px solid var(--border);
       transition: transform 0.2s;
     }
 
     .amenity-card:hover { transform: translateY(-4px); }
-
-    .amenity-icon {
-      font-size: 1.6rem;
-      margin-bottom: 10px;
-      display: block;
-    }
-
-    .amenity-card h4 {
-      font-size: 1rem;
-      margin-bottom: 4px;
-      color: var(--primary);
-    }
-
-    .amenity-card p {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
+    .amenity-icon { font-size: 1.5rem; margin-bottom: 10px; display: block; }
+    .amenity-card h4 { font-size: 1rem; margin-bottom: 4px; color: var(--primary); }
+    .amenity-card p { font-size: 0.86rem; color: var(--muted); }
 
     /* Gallery */
     .gallery-grid {
@@ -382,7 +424,7 @@
       width: 100%;
       height: 240px;
       object-fit: cover;
-      border-radius: 12px;
+      border-radius: 14px;
       transition: transform 0.3s;
     }
 
@@ -401,13 +443,13 @@
       height: 100%;
       min-height: 360px;
       border: 0;
-      border-radius: 14px;
+      border-radius: 16px;
     }
 
     .nearby-list {
       background: var(--surface);
       padding: 28px;
-      border-radius: 14px;
+      border-radius: 16px;
       border: 1px solid var(--border);
     }
 
@@ -416,7 +458,7 @@
       justify-content: space-between;
       padding: 12px 0;
       border-bottom: 1px solid var(--border);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
     .nearby-item:last-child { border-bottom: none; }
@@ -429,7 +471,7 @@
       gap: 36px;
       background: var(--surface);
       padding: 40px;
-      border-radius: 16px;
+      border-radius: 18px;
       border: 1px solid var(--border);
     }
 
@@ -438,14 +480,14 @@
       width: 100%;
       padding: 12px;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       font-family: inherit;
     }
 
     footer {
       background: var(--primary);
       color: #E5E7EB;
-      padding: 48px 0 24px;
+      padding: 50px 0 24px;
       font-size: 0.92rem;
     }
 
@@ -456,7 +498,7 @@
       margin-bottom: 32px;
     }
 
-    footer h3 { color: #fff; margin-bottom: 14px; font-size: 1.2rem; }
+    footer h3 { color: #fff; margin-bottom: 14px; font-size: 1.45rem; }
     footer a:hover { color: #fff; text-decoration: underline; }
 
     .footer-bottom {
@@ -493,16 +535,18 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 72px;
+        top: 88px;
         left: 0;
         right: 0;
-        background: #fff;
+        background: rgba(16, 24, 20, 0.96);
+        backdrop-filter: blur(10px);
         flex-direction: column;
-        padding: 20px;
-        border-bottom: 1px solid var(--border);
+        padding: 24px;
+        gap: 18px;
       }
       .nav-links.active { display: flex; }
       .menu-toggle { display: block; }
+      .hero { min-height: 88vh; padding-top: 120px; }
       .booking-bar { grid-template-columns: 1fr; }
       .gallery-grid { grid-template-columns: 1fr; }
       .mobile-bar { display: flex; }
@@ -515,15 +559,15 @@
   <!-- Header -->
   <header>
     <div class="container nav">
-      <a href="#" class="logo">🌿 The Jungle Retreat Farms</a>
+      <a href="#" class="logo">The Jungle Retreat</a>
       <button class="menu-toggle" onclick="toggleMenu()">☰</button>
       <nav class="nav-links" id="navLinks">
-        <a href="#stay">The Villa</a>
-        <a href="#amenities">Amenities</a>
-        <a href="#gallery">Gallery</a>
+        <a href="#stay">About Us</a>
+        <a href="#amenities">Experiences</a>
+        <a href="#gallery">Villas</a>
         <a href="#location">Location</a>
         <a href="#contact">Contact</a>
-        <a href="https://wa.me/919650338897?text=Hi%20The%20Jungle%20Retreat%20Farms%2C%20I%20want%20to%20enquire%20about%20a%20stay." target="_blank" class="btn-whatsapp" style="padding:8px 16px;">Book Now</a>
+        <a href="https://wa.me/919650338897?text=Hi%20The%20Jungle%20Retreat%20Farms%2C%20I%20want%20to%20enquire%20about%20a%20stay." target="_blank" class="nav-book-btn">Book Now</a>
       </nav>
     </div>
   </header>
@@ -531,54 +575,64 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="container">
-      <div class="hero-content">
-        <span class="badge">📍 Near Hindon Airport, Ghaziabad</span>
-        <h1>Private 3BHK Pool Villa Made for Slow Stays</h1>
-        <p>A peaceful farm-stay escape close to Delhi NCR featuring a private pool, bonfire nights, BBQ setup, and spacious indoor-outdoor living.</p>
+      <div class="hero-main">
+        <h1>Absolute Privacy,<br>Endless Serenity</h1>
+        <p>Hidden near Hindon Airport in Ghaziabad, our private 3BHK farm villa offers a sanctuary where nature and comfort exist in harmony — with nothing but calm evenings around you.</p>
       </div>
 
-      <!-- Direct WhatsApp Availability Bar -->
-      <div class="booking-bar">
-        <div class="field">
-          <label for="checkin">Check-in Date</label>
-          <input type="date" id="checkin" />
+      <div class="hero-bottom">
+        <div class="hero-pills">
+          <span class="hero-pill">Private Pool</span>
+          <span class="hero-pill">Bonfire &amp; BBQ</span>
+          <span class="hero-pill">3BHK Farm Villa</span>
         </div>
-        <div class="field">
-          <label for="checkout">Check-out Date</label>
-          <input type="date" id="checkout" />
-        </div>
-        <div class="field">
-          <label for="guests">Guests</label>
-          <select id="guests">
-            <option value="2 Guests">2 Guests</option>
-            <option value="4 Guests">4 Guests</option>
-            <option value="6 Guests">6 Guests</option>
-            <option value="8+ Guests">8+ Guests (Group)</option>
-          </select>
-        </div>
-        <button class="btn-whatsapp" onclick="sendWhatsAppBooking()" style="height:44px;">Check Availability</button>
+        <a href="#booking-bar" class="hero-cta-link">Begin Your Journey Today</a>
       </div>
     </div>
   </section>
+
+  <!-- Direct WhatsApp Availability Bar -->
+  <div class="container booking-section" id="booking-bar">
+    <div class="booking-bar">
+      <div class="field">
+        <label for="checkin">Check-in Date</label>
+        <input type="date" id="checkin" />
+      </div>
+      <div class="field">
+        <label for="checkout">Check-out Date</label>
+        <input type="date" id="checkout" />
+      </div>
+      <div class="field">
+        <label for="guests">Guests</label>
+        <select id="guests">
+          <option value="2 Guests">2 Guests</option>
+          <option value="4 Guests">4 Guests</option>
+          <option value="6 Guests">6 Guests</option>
+          <option value="8+ Guests">8+ Guests (Group)</option>
+        </select>
+      </div>
+      <button class="btn-whatsapp" onclick="sendWhatsAppBooking()" style="height:44px;">Check Availability</button>
+    </div>
+  </div>
 
   <!-- Key Highlights -->
   <div class="highlights">
     <div class="container highlights-grid">
       <div class="highlight-item">
-        <strong>3 Bedrooms & 3 Baths</strong>
-        <span>Spacious drawing & dining hall</span>
+        <strong>3 Bedrooms &amp; 3 Baths</strong>
+        <span>Spacious drawing &amp; dining hall</span>
       </div>
       <div class="highlight-item">
         <strong>Private Pool</strong>
         <span>Clean, exclusive villa access</span>
       </div>
       <div class="highlight-item">
-        <strong>Bonfire & BBQ</strong>
+        <strong>Bonfire &amp; BBQ</strong>
         <span>Evening outdoor dining area</span>
       </div>
       <div class="highlight-item">
-        <strong>Free Parking & Wi-Fi</strong>
-        <span>24-hr security & power backup</span>
+        <strong>Free Parking &amp; Wi-Fi</strong>
+        <span>24-hr security &amp; power backup</span>
       </div>
     </div>
   </div>
@@ -602,7 +656,7 @@
             <span class="chip">Pet Friendly</span>
           </div>
           <p style="margin-bottom:16px; color:var(--muted);">Enjoy air-conditioned bedrooms, a huge drawing and dining hall, terrace seating, streaming TV, washing machine, and dedicated outdoor space.</p>
-          
+
           <div class="rules-box">
             <p><strong>Check-in:</strong> 2:00 PM &nbsp;|&nbsp; <strong>Check-out:</strong> 10:00 AM</p>
             <p><strong>Cancellation:</strong> Free cancellation up to 3 days before check-in.</p>
@@ -631,12 +685,12 @@
         </div>
         <div class="amenity-card">
           <span class="amenity-icon">🔥</span>
-          <h4>Bonfire & Barbecue</h4>
+          <h4>Bonfire &amp; Barbecue</h4>
           <p>Outdoor seating ideal for winter evenings.</p>
         </div>
         <div class="amenity-card">
           <span class="amenity-icon">❄️</span>
-          <h4>Air Conditioning & TV</h4>
+          <h4>Air Conditioning &amp; TV</h4>
           <p>AC rooms with flat-screen streaming TV.</p>
         </div>
         <div class="amenity-card">
@@ -691,7 +745,7 @@
   <section id="location" style="background:#fff;">
     <div class="container">
       <div class="section-head">
-        <h2>Location & Nearby Attractions</h2>
+        <h2>Location &amp; Nearby Attractions</h2>
         <p>Close to the city, away from the noise — a few steps from Hindon Airport.</p>
       </div>
 
@@ -757,9 +811,9 @@
         </div>
         <div>
           <h3>Quick Links</h3>
-          <p><a href="#stay">The Villa</a></p>
-          <p><a href="#amenities">Amenities</a></p>
-          <p><a href="#gallery">Gallery</a></p>
+          <p><a href="#stay">About Us</a></p>
+          <p><a href="#amenities">Experiences</a></p>
+          <p><a href="#gallery">Villas</a></p>
           <p><a href="#location">Location</a></p>
         </div>
         <div>
